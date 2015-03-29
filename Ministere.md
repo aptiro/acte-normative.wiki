@@ -32,13 +32,18 @@
         content: [
           {
             name: "Proiect de lege",
-            uri: "http://www.mcsi.ro/CMSPages/GetFile.aspx?nodeguid=eb7ca060-a1af-4791-85dc-4b962b282625",
+            value: "http://www.mcsi.ro/CMSPages/GetFile.aspx?nodeguid=eb7ca060-a1af-4791-85dc-4b962b282625",
             type: "uri"
           },
           {
             name: "Notă de fundamentare Lege 109/2007",
-            uri: "http://www.mcsi.ro/Transparenta-decizionala/Proiecte-2015/nota-de-fundamentare-lege-109-18-03-2015",
+            value: "http://www.mcsi.ro/Transparenta-decizionala/Proiecte-2015/nota-de-fundamentare-lege-109-18-03-2015",
             type: "uri"
+          },
+          {
+            name: "Motive pentru care nimic nu merge",
+            value: "Python e oribil Python e oribil Python e oribil Python e oribil Python e oribil Python e oribil Python e oribil Python e oribil Python e oribil ",
+            type: "text"
           }
         ]
 }]
