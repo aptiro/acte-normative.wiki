@@ -23,3 +23,6 @@
         ]
 }]
 ```
+
+# Scrapere
+* https://github.com/zmack/scrappy
