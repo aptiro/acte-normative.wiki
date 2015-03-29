@@ -25,7 +25,7 @@
 
 # Structură JSON de la parsere
 
-```
+```json
 [
     {
         "url": "http://www.mcsi.ro/Minister/Comunicate-de-presa-2014/Campania--Hai-pe-net!-,-editia-2015,-a-inceput",
